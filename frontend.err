@@ -1,0 +1,88 @@
+Error: [31m  Failed to scan for dependencies from entries:
+  C:/Users/cd/Desktop/apis/frontend/index.html
+
+  [39m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mExpected "}" but found ":"[0m
+
+    src/pages/client/ApiKeys.tsx:157:41:
+[37m      157 │               &nbsp;&nbsp;-d '{"question"[32m:[37m "Hello, how are you?"}'
+          │                                          [32m^[37m
+          ╵                                          [32m}[0m
+
+
+    at failureErrorWithLog (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:1472:15)
+    at C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:945:25
+    at runOnEndCallbacks (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:1315:45)
+    at buildResponseToResult (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:943:7)
+    at C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:955:9
+    at new Promise (<anonymous>)
+    at requestCallbacks.on-end (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:954:54)
+    at handleRequest (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:647:17)
+    at handleIncomingPacket (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:672:7)
+    at Socket.readFromStdout (C:\Users\cd\Desktop\apis\frontend\node_modules\esbuild\lib\main.js:600:7)
+[2m٧:٠٢:٢٦ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/stats[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m٧:٠٢:٢٦ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/stats[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٢:٢٧ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٢:٢٧ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٣:١٢ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٤:٥٦ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٥:٠١ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٥:٠١ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٥:٠٩ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٥:٢٨ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٩:١٥ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:٠٩:١٥ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:١٠:٥١ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:١٠:٥٣ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٧:١١:٥٣ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٨:٥٢:٠٤ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m٨:٥٢:٠٤ م[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/tenants?limit=100[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)

@@ -1,0 +1,143 @@
+{
+  "admins": {
+    "88b256a5-c985-4a88-8fc3-04838ccc1663": {
+      "id": "88b256a5-c985-4a88-8fc3-04838ccc1663",
+      "email": "admin@nawwa.com",
+      "passwordHash": "6f2cb9dd8f4b65e24e1c3f3fa5bc57982349237f11abceacd45bbcb74d621c25",
+      "name": "Admin",
+      "role": "superadmin",
+      "createdAt": {
+        "__date": "2026-07-06T14:21:21.596Z"
+      }
+    }
+  },
+  "tenants": {
+    "e094a4d3-3bfc-47a3-a979-e5a7ab305b39": {
+      "id": "e094a4d3-3bfc-47a3-a979-e5a7ab305b39",
+      "name": "talabaktam",
+      "email": "aistam379@gmail.com",
+      "company": "",
+      "plan": "free",
+      "status": "active",
+      "createdAt": {
+        "__date": "2026-07-06T14:29:07.669Z"
+      },
+      "updatedAt": {
+        "__date": "2026-07-06T14:29:07.669Z"
+      },
+      "config": {
+        "useGlobalKeys": true,
+        "apiKeys": {},
+        "branding": {
+          "primaryColor": "#2563eb",
+          "secondaryColor": "#1e40af",
+          "companyName": "My Company"
+        },
+        "systemPrompt": "You are a helpful AI assistant powered by Nawwa Code. Provide accurate, concise answers.",
+        "rateLimits": {
+          "requestsPerDay": 100,
+          "requestsPerMinute": 10,
+          "concurrentRequests": 5
+        },
+        "ragEnabled": false,
+        "allowedModels": [
+          "tier1",
+          "tier2",
+          "tier3"
+        ]
+      },
+      "usage": {
+        "totalRequests": 0,
+        "todayRequests": 0,
+        "lastResetDate": "2026-07-06",
+        "dailyUsage": {}
+      }
+    },
+    "c6f3a1f1-dfaa-4697-ba0f-79eca3b35e91": {
+      "id": "c6f3a1f1-dfaa-4697-ba0f-79eca3b35e91",
+      "name": "ihab",
+      "email": "csc@gmail.com",
+      "company": "",
+      "plan": "free",
+      "status": "active",
+      "createdAt": {
+        "__date": "2026-07-06T18:01:42.858Z"
+      },
+      "updatedAt": {
+        "__date": "2026-07-06T18:22:06.377Z"
+      },
+      "config": {
+        "useGlobalKeys": false,
+        "apiKeys": {
+          "groq": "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",
+          "cerebras": "csk-4cmp2hhcjhn8nw3dfhw324f5wknekjty5jmed6fchn9ekrjx",
+          "gemini": "AQ.Ab8RN6LUQ7aJEgrp0O6bbTg4OjLDK4w3p89ckkfedf55_NAx9A",
+          "openrouter": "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"
+        },
+        "branding": {
+          "primaryColor": "#2563eb",
+          "secondaryColor": "#1e40af",
+          "companyName": "My Company"
+        },
+        "systemPrompt": "You are a helpful AI assistant powered by Nawwa Code. Provide accurate, concise answers.",
+        "rateLimits": {
+          "requestsPerDay": 100,
+          "requestsPerMinute": 10,
+          "concurrentRequests": 5
+        },
+        "ragEnabled": false,
+        "allowedModels": [
+          "tier1",
+          "tier2",
+          "tier3"
+        ]
+      },
+      "usage": {
+        "totalRequests": 4,
+        "todayRequests": 4,
+        "lastResetDate": "2026-07-06",
+        "dailyUsage": {}
+      }
+    }
+  },
+  "api_keys": {
+    "3911f5c0-2e8a-4aa9-b123-ef7659be2dee": {
+      "id": "3911f5c0-2e8a-4aa9-b123-ef7659be2dee",
+      "tenantId": "e094a4d3-3bfc-47a3-a979-e5a7ab305b39",
+      "key": "nw-e094a4d3-375487bfe2b6419ea3de6461",
+      "name": "Default API Key",
+      "createdAt": {
+        "__date": "2026-07-06T14:29:07.670Z"
+      },
+      "active": true
+    },
+    "260d0415-a546-44fa-9111-003297ea2473": {
+      "id": "260d0415-a546-44fa-9111-003297ea2473",
+      "tenantId": "c6f3a1f1-dfaa-4697-ba0f-79eca3b35e91",
+      "key": "nw-c6f3a1f1-ce4ee1529e0a45a98937ce07",
+      "name": "Default API Key",
+      "createdAt": {
+        "__date": "2026-07-06T18:01:42.860Z"
+      },
+      "active": true
+    }
+  },
+  "tenants/c6f3a1f1-dfaa-4697-ba0f-79eca3b35e91/usage": {
+    "2026-07-06": {
+      "date": "2026-07-06",
+      "total": 4,
+      "byProvider": {
+        "openrouter": 3,
+        "groq": 1
+      },
+      "byModel": {
+        "openai/gpt-4o-mini": 3,
+        "llama-3.3-70b-versatile": 1
+      },
+      "tokensUsed": 230,
+      "totalResponseTime": 27166,
+      "requestCount": 4,
+      "avgResponseTime": 6792
+    }
+  }
+}

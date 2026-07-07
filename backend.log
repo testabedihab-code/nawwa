@@ -1,0 +1,20 @@
+
+> nawwa-code-api@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 21:21:46 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+Initializing Nawwa Code API...
+[database] Using local file-backed database (backend/.data/db.json).
+[database] Set FIREBASE_* credentials in .env to use Firestore.
+Database initialized.
+Cache initialized.
+
+========================================
+  Nawwa Code API Server
+  Version: 1.0.0
+  Environment: development
+  Port: 3000
+  API: http://localhost:3000
+  Dashboard: http://localhost:5173
+========================================
+      
