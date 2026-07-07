@@ -14,11 +14,9 @@
     "declarationMap": true,
     "sourceMap": true,
     "baseUrl": ".",
-    "paths": {
-      "@shared/*": ["../shared/*"],
-      "@/*": ["src/*"]
-    }
+   "paths": {
+  "@shared/*": ["./src/shared/*"]
   },
-  "include": ["src/**/*", "../shared/**/*"],
+ "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
 }
