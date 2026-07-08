@@ -1,6 +1,6 @@
 import admin from 'firebase-admin';
 import { config } from '../config';
-import type { Tenant, ApiKey, DocumentRecord, AdminUser } from '../../shared/types';
+import type { Tenant, ApiKey, DocumentRecord, AdminUser } from '../shared/types';
 import { createLocalFirestore, LocalFieldValue } from './localDb';
 
 // Loosely typed so the local dev shim is drop-in compatible with Firestore.
