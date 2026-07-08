@@ -1,5 +1,11 @@
 import { config } from '../../config';
 
+interface MistralResponse {
+  choices?: Array<{ message?: { content: string } }>;
+  usage?: { prompt_tokens: number; completion_tokens: number; total_tokens: number };
+  model?: string;
+}
+
 export async function callMistral(
   prompt: string,
   model: string = 'mistral-large-latest',
@@ -34,7 +40,7 @@ export async function callMistral(
     throw new Error(`MISTRAL_ERROR ${response.status}: ${errorBody}`);
   }
 
-  const data = await response.json();
+  const data: MistralResponse = await response.json();
   return {
     content: data.choices?.[0]?.message?.content || '',
     model: data.model || model,
